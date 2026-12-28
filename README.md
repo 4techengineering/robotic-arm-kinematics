@@ -27,7 +27,7 @@ $$\theta_3 = \phi - \theta_1 - \theta_2$$
 ## Quick Start
 
 ```bash
-git clone https://github.com/4techno/robotic-arm-kinematics.git
+git clone https://github.com/4techengineering/robotic-arm-kinematics.git
 cd robotic-arm-kinematics
 python kinematics.py --x 180 --y 120 --phi 0
 ```
